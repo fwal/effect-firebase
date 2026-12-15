@@ -18,6 +18,7 @@ catalog:
 catalogs:
   peer:
     effect: ^4.0.0
+    firebase: ^12.18.0 || ^13.0.0
 
 ignoredBuiltDependencies:
   - msgpackr-extract
